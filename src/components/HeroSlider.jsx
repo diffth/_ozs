@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react'
 import { useLang } from '../i18n/LanguageProvider.jsx'
+import MonthText from './MonthText.jsx'
 
 const INTERVAL = 5500
 
@@ -146,7 +147,7 @@ export default function HeroSlider() {
 
         {/* key 를 바꿔 장면이 넘어갈 때마다 스티커가 다시 튀어나오게 합니다. */}
         <span key={current.key} className={`hero-pop__sticker hero-pop__sticker--${current.tone}`}>
-          {t(current.sticker)}
+          <MonthText text={t(current.sticker)} />
         </span>
       </div>
 

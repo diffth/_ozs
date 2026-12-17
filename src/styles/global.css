@@ -515,6 +515,18 @@ img {
   color: #ffffff;
 }
 
+/* 출시 월만 크고 다른 색으로 강조합니다. 바탕색에 따라 글자색을 바꿉니다. */
+.release-month {
+  font-size: 1.6em;
+  line-height: 1;
+  color: #d5003c;
+}
+
+.hero-pop__sticker--blue .release-month,
+.mint-sec__sticker .release-month {
+  color: #fff176;
+}
+
 /* 장면이 바뀔 때 스티커를 새로 붙이는 느낌으로 톡 튀어나오게 합니다. */
 .hero-slider .hero-pop__sticker {
   animation: sticker-pop 0.5s var(--ease-pop) both;

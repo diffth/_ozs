@@ -3,6 +3,7 @@ import CardSlider from '../components/CardSlider.jsx'
 import HeroSlider from '../components/HeroSlider.jsx'
 import Seo from '../components/Seo.jsx'
 import WorksLedger from '../components/WorksLedger.jsx'
+import MonthText from '../components/MonthText.jsx'
 import { capabilities, site } from '../data/site.js'
 import { useLang } from '../i18n/LanguageProvider.jsx'
 
@@ -133,7 +134,7 @@ export default function Home() {
         <div className="wrap mint-sec__wrap">
           <div>
             <span className="badge-pop" style={{ background: '#ffffff', color: '#004d40', marginBottom: '1.25rem' }}>
-              {t('home.mintBadge')}
+              <MonthText text={t('home.mintBadge')} />
             </span>
             <h2 className="mint-sec__title">{t('home.mintTitle')}</h2>
             <p className="mint-sec__desc">
@@ -164,7 +165,7 @@ export default function Home() {
                 />
               </picture>
             </a>
-            <span className="mint-sec__sticker">{t('home.mintSticker')}</span>
+            <span className="mint-sec__sticker"><MonthText text={t('home.mintSticker')} /></span>
           </div>
         </div>
       </section>

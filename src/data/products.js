@@ -117,8 +117,8 @@ export const products = [
     index: '05',
     name: 'NAIAS',
     kind: 'Game',
-    year: '2026',
-    status: 'demo',
+    year: '2027.02',
+    status: 'steam-upcoming',
     summary: {
       ko: '축제가 열린 강변 마을에서 물총 하나로 벌이는 카툰풍 물싸움 대회.',
       en: 'A cartoon water-gun tournament set in a festival-bound riverside village.',
@@ -140,6 +140,7 @@ export const products = [
         value: 'Unreal Engine',
       },
       { label: { ko: '공개', en: 'Launched' }, value: { ko: '2026.10 (데모)', en: '2026.10 (demo)' } },
+      { label: { ko: '출시 예정', en: 'Release' }, value: { ko: '2027.02 (스팀)', en: '2027.02 (Steam)' } },
       {
         label: { ko: '역할', en: 'Role' },
         value: { ko: '기획, 디자인, 개발', en: 'Planning, design, development' },
@@ -158,8 +159,8 @@ export const products = [
     index: '04',
     name: 'Wind Courier',
     kind: 'Game',
-    year: '2026',
-    status: 'demo',
+    year: '2027.01',
+    status: 'steam-upcoming',
     summary: {
       ko: '1920년대 유럽 시골을 닮은 수채화 세계를 나는 우편 비행 어드벤처.',
       en: 'A peaceful flying adventure through a watercolour world inspired by 1920s rural Europe.',
@@ -181,6 +182,7 @@ export const products = [
         value: 'Unreal Engine',
       },
       { label: { ko: '공개', en: 'Launched' }, value: { ko: '2026.09 (데모)', en: '2026.09 (demo)' } },
+      { label: { ko: '출시 예정', en: 'Release' }, value: { ko: '2027.01 (스팀)', en: '2027.01 (Steam)' } },
       {
         label: { ko: '역할', en: 'Role' },
         value: { ko: '기획, 디자인, 개발', en: 'Planning, design, development' },
@@ -323,6 +325,7 @@ export const statusLabel = {
   released: { ko: '출시', en: 'Released' },
   'in-development': { ko: '개발 중', en: 'In development' },
   demo: { ko: '데모 공개중', en: 'Demo live' },
+  'steam-upcoming': { ko: '스팀 출시 예정', en: 'Coming to Steam' },
   archived: { ko: '보관', en: 'Archived' },
 }
 
