@@ -8,6 +8,41 @@
 // ─────────────────────────────────────────────
 export const products = [
   {
+    slug: 'sunken-garden',
+    index: '09',
+    name: 'Sunken Garden',
+    kind: 'Game',
+    year: '2026',
+    status: 'in-development',
+    summary: {
+      ko: '한 달 뒤 물에 잠길 읍내에서 잊고 있던 비밀의 정원을 되살리는 짧은 내러티브 어드벤처.',
+      en: 'A short narrative adventure about restoring a forgotten secret garden in a town that will be underwater in a month.',
+    },
+    description: {
+      ko: '댐 건설로 한 달 뒤 물에 잠길 할머니의 읍내에 가람이 20년 만에 돌아옵니다. 어린 시절 방학 때 할머니를 따라가 본 뒤 잊어버린 집 뒤의 비밀의 정원을 찾아 되살리는 동안, 열일곱 살 여름에 끝난 첫사랑의 진실을 마주하게 됩니다. 한국어 제목은 《작은 정원》이며 지금 개발하고 있습니다.',
+      en: 'Garam returns after twenty years to his grandmother’s riverside town, which a new dam will put underwater in a month. As he finds and restores the secret garden behind her house — visited on childhood holidays and since forgotten — he comes to face the truth of a first love that ended in the summer he was seventeen. Currently in development.',
+    },
+    thumb: '/img/sunken-garden.jpg',
+    cover: '/img/sunken-garden.jpg',
+    shots: [],
+    spec: [
+      {
+        label: { ko: '장르', en: 'Genre' },
+        value: { ko: '내러티브 어드벤처', en: 'Narrative adventure' },
+      },
+      {
+        label: { ko: '게임엔진', en: 'Game engine' },
+        value: 'Unreal Engine',
+      },
+      {
+        label: { ko: '역할', en: 'Role' },
+        value: { ko: '기획, 디자인, 개발', en: 'Planning, design, development' },
+      },
+    ],
+    stores: [],
+    presskit: false,
+  },
+  {
     slug: 'where-monsters-live',
     index: '08',
     name: 'Where Monsters Live',

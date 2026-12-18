@@ -82,6 +82,11 @@ export const dict = {
       ko: 'Where Monsters Live — 밤 숲길에서 곱슬머리 소년이 낡은 누비이불로 된 거대한 괴물을 올려다보는 일러스트',
       en: 'Where Monsters Live — a curly-haired boy on a night forest path looking up at a giant monster made of worn patchwork quilts',
     },
+    gardenSticker: { ko: '🛠️ 개발중', en: '🛠️ IN DEVELOPMENT' },
+    gardenImgAlt: {
+      ko: 'Sunken Garden — 해 질 녘 낡은 나무 선착장에 나란히 앉은 두 사람이 물에 잠긴 읍내와 꽃에 덮인 정자를 바라보는 일러스트',
+      en: 'Sunken Garden — two people sitting side by side on a worn wooden jetty at sunset, looking out over a flooded town and a flower-covered gazebo',
+    },
 
     featuredTitle: { ko: 'EXPLORE OUR WORKS! ⚡', en: 'EXPLORE OUR WORKS! ⚡' },
     featuredSubtitle: {
@@ -90,6 +95,16 @@ export const dict = {
     },
     featuredAria: { ko: '대표 작품', en: 'Featured projects' },
     featured: [
+      {
+        slug: 'sunken-garden',
+        tag: { ko: '내러티브 어드벤처 게임', en: 'Narrative Adventure Game' },
+        name: 'Sunken Garden',
+        date: { ko: '개발 중', en: 'In Dev' },
+        desc: {
+          ko: '한 달 뒤 물에 잠길 할머니의 읍내에 돌아와, 잊고 있던 비밀의 정원을 되살리며 열일곱 살 여름의 첫사랑을 다시 마주하는 짧은 내러티브 어드벤처입니다.',
+          en: 'A short narrative adventure: return to a town that will be underwater in a month, restore a forgotten secret garden, and face a first love from the summer you were seventeen.',
+        },
+      },
       {
         slug: 'where-monsters-live',
         tag: { ko: '이야기 모험 게임', en: 'Story Adventure Game' },

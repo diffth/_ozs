@@ -65,6 +65,17 @@ const SLIDES = [
     sticker: 'home.monstersSticker',
     tone: 'purple',
   },
+  {
+    key: 'sunken-garden',
+    name: 'Sunken Garden',
+    webp: '/img/sunken-garden.webp',
+    jpg: '/img/sunken-garden.jpg',
+    width: 1672,
+    height: 941,
+    alt: 'home.gardenImgAlt',
+    sticker: 'home.gardenSticker',
+    tone: 'green',
+  },
 ]
 
 function prefersReducedMotion() {
