@@ -8,6 +8,41 @@
 // ─────────────────────────────────────────────
 export const products = [
   {
+    slug: 'off-route',
+    index: '10',
+    name: 'OFF ROUTE',
+    kind: 'Game',
+    year: '2026',
+    status: 'in-development',
+    summary: {
+      ko: '물이 하늘로 흐르는 해양 도시에서 퇴근 직전의 시설 점검 직원이 고장 난 도시 설비를 타고 넘는 비전투 3D 액션 어드벤처.',
+      en: 'A combat-free 3D action adventure in which a facility inspector, minutes from clocking out, climbs across malfunctioning city machinery in an ocean city where water flows up into the sky.',
+    },
+    description: {
+      ko: '중력 제어로 바닷물이 수직 수로를 따라 흐르는 가까운 미래의 해양 도시. 퇴근 직전의 시설 점검 직원 린은 업무용 압축 공기 이동기 하나로 움직이기 시작한 교량과 부유 시설을 타고 넘으며 현장에 갇힌 동생 이안을 데리러 갑니다. 무기 대신 이동기, 적 대신 오작동하는 거대 설비가 있고, 설비는 부수는 대신 멈춰서 제자리로 돌려놓습니다. 한국어 부제는 《잔업》이며 지금 개발하고 있습니다.',
+      en: 'A near-future ocean city where gravity control sends seawater up vertical canals. Lin, a facility inspector about to clock out, uses a single piece of work gear — a compressed-air recoil mover — to cross bridges and floating structures that have started to move, on the way to bring back a younger brother, Ian, who is stranded on site. There is a mover instead of a weapon and giant malfunctioning machinery instead of enemies; you stop the machines and set them back in place rather than destroy them. Currently in development.',
+    },
+    thumb: '/img/off-route.jpg',
+    cover: '/img/off-route.jpg',
+    shots: [],
+    spec: [
+      {
+        label: { ko: '장르', en: 'Genre' },
+        value: { ko: '3D 액션 어드벤처', en: '3D action adventure' },
+      },
+      {
+        label: { ko: '게임엔진', en: 'Game engine' },
+        value: 'Unreal Engine',
+      },
+      {
+        label: { ko: '역할', en: 'Role' },
+        value: { ko: '기획, 디자인, 개발', en: 'Planning, design, development' },
+      },
+    ],
+    stores: [],
+    presskit: false,
+  },
+  {
     slug: 'sunken-garden',
     index: '09',
     name: 'Sunken Garden',

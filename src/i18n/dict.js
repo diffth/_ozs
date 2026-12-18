@@ -87,6 +87,11 @@ export const dict = {
       ko: 'Sunken Garden — 해 질 녘 낡은 나무 선착장에 나란히 앉은 두 사람이 물에 잠긴 읍내와 꽃에 덮인 정자를 바라보는 일러스트',
       en: 'Sunken Garden — two people sitting side by side on a worn wooden jetty at sunset, looking out over a flooded town and a flower-covered gazebo',
     },
+    offRouteSticker: { ko: '🛠️ 개발중', en: '🛠️ IN DEVELOPMENT' },
+    offRouteImgAlt: {
+      ko: 'OFF ROUTE — 해 질 녘 해양 도시의 난간에 선 직원이 건물 사이를 흐르는 수직 수로와 수상버스를 바라보는 일러스트',
+      en: 'OFF ROUTE — a worker at a railing at sunset, looking out over an ocean city where vertical canals and water buses run between the towers',
+    },
 
     featuredTitle: { ko: 'EXPLORE OUR WORKS! ⚡', en: 'EXPLORE OUR WORKS! ⚡' },
     featuredSubtitle: {
@@ -95,6 +100,16 @@ export const dict = {
     },
     featuredAria: { ko: '대표 작품', en: 'Featured projects' },
     featured: [
+      {
+        slug: 'off-route',
+        tag: { ko: '3D 액션 어드벤처 게임', en: '3D Action Adventure Game' },
+        name: 'OFF ROUTE',
+        date: { ko: '개발 중', en: 'In Dev' },
+        desc: {
+          ko: '물이 하늘로 흐르는 해양 도시에서 퇴근 직전의 시설 점검 직원이 압축 공기 이동기 하나로 고장 난 도시 설비를 타고 넘으며 동생을 데리러 가는 비전투 3D 액션 어드벤처입니다.',
+          en: 'A combat-free 3D action adventure: in an ocean city where water flows up into the sky, a facility inspector about to clock out crosses malfunctioning city machinery with a compressed-air mover to bring a sibling home.',
+        },
+      },
       {
         slug: 'sunken-garden',
         tag: { ko: '내러티브 어드벤처 게임', en: 'Narrative Adventure Game' },

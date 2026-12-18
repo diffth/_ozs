@@ -76,6 +76,17 @@ const SLIDES = [
     sticker: 'home.gardenSticker',
     tone: 'green',
   },
+  {
+    key: 'off-route',
+    name: 'OFF ROUTE',
+    webp: '/img/off-route.webp',
+    jpg: '/img/off-route.jpg',
+    width: 1454,
+    height: 818,
+    alt: 'home.offRouteImgAlt',
+    sticker: 'home.offRouteSticker',
+    tone: 'blue',
+  },
 ]
 
 function prefersReducedMotion() {
