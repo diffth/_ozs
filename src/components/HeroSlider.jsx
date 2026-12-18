@@ -98,6 +98,17 @@ const SLIDES = [
     sticker: 'home.windupGuardSticker',
     tone: 'red',
   },
+  {
+    key: 'equilibra',
+    name: 'Equilibra',
+    webp: '/img/equilibra.webp',
+    jpg: '/img/equilibra.jpg',
+    width: 1671,
+    height: 941,
+    alt: 'home.equilibraImgAlt',
+    sticker: 'home.equilibraSticker',
+    tone: 'yellow',
+  },
 ]
 
 function prefersReducedMotion() {

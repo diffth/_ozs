@@ -8,6 +8,41 @@
 // ─────────────────────────────────────────────
 export const products = [
   {
+    slug: 'equilibra',
+    index: '12',
+    name: 'Equilibra',
+    kind: 'Game',
+    year: '2026',
+    status: 'in-development',
+    summary: {
+      ko: '세상이 멈춘 지 60년, 날씨가 멈춘 땅을 지나 수리공과 정체불명의 소녀가 잠든 탑들을 깨우며 떠나는 퍼즐 어드벤처.',
+      en: 'A puzzle adventure set sixty years after the world stopped, in which a repairer and a mysterious girl cross lands of frozen weather, waking the sleeping towers along the way.',
+    },
+    description: {
+      ko: '대붕괴 후 60년, 도시는 숲에 덮였고 사람들은 옛 선로를 따라 작은 마을을 이루어 밝게 살고 있습니다. 탑이 멈춘 뒤로 지역마다 그날의 날씨가 그대로 굳어, 끝없는 봄과 걷히지 않는 안개, 공중에 멈춘 눈, 그치지 않는 비가 이어집니다. 선로마을의 하나뿐인 수리공은 맑은 날 온몸이 젖은 채 찾아온 소녀 나루, 저울추처럼 생긴 작은 정비 로봇 추와 함께 낡은 궤도 수레를 타고 비에 잠겨 가는 항구 물길포로 향합니다. 수리공이 고치고 나루가 깨우며, 탑 안에서는 무게와 균형을 맞추는 저울 퍼즐을 풉니다. 탑을 깨우면 마을에 불이 밝아지는 대신 날씨가 바뀌기 때문에, 완전히 깨울지 반만 깨울지 그대로 둘지는 플레이어가 고릅니다. 지금 개발하고 있습니다.',
+      en: 'Sixty years after the collapse, forests have covered the cities and people live cheerfully in small villages strung along the old railway. When the towers stopped, each region’s weather froze as it was that day: an endless spring, a fog that never lifts, snow hanging in mid-air, rain that never ends. The only repairer in a railside village sets out on a worn rail cart for Mulgilpo, a harbour slowly sinking under the rain, together with Naru — a girl who turned up soaked through on a clear day — and Chu, a small maintenance robot shaped like a scale weight. The repairer fixes and Naru wakes; inside each tower you solve scale puzzles of weight and balance. Waking a tower brings brighter lights to the villages but changes the weather, so whether to wake it fully, halfway or not at all is up to you. Currently in development.',
+    },
+    thumb: '/img/equilibra.jpg',
+    cover: '/img/equilibra.jpg',
+    shots: [],
+    spec: [
+      {
+        label: { ko: '장르', en: 'Genre' },
+        value: { ko: '퍼즐 어드벤처', en: 'Puzzle adventure' },
+      },
+      {
+        label: { ko: '게임엔진', en: 'Game engine' },
+        value: 'Unreal Engine',
+      },
+      {
+        label: { ko: '역할', en: 'Role' },
+        value: { ko: '기획, 디자인, 개발', en: 'Planning, design, development' },
+      },
+    ],
+    stores: [],
+    presskit: false,
+  },
+  {
     slug: 'windup-guard',
     index: '11',
     name: 'Windup Guard',

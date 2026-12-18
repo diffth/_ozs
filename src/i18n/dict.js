@@ -97,6 +97,11 @@ export const dict = {
       ko: 'Windup Guard — 달밤의 아이 방에서 등에 태엽이 달린 빨간 제복의 장난감 근위병이 잠든 아이 앞에 서서 창밖에서 뻗어 오는 나뭇가지 손을 막아서는 일러스트',
       en: 'Windup Guard — in a moonlit child’s room, a toy guardsman in a red tunic with a windup key in his back stands before a sleeping child, holding off a branch-like hand reaching in through the window',
     },
+    equilibraSticker: { ko: '🛠️ 개발중', en: '🛠️ IN DEVELOPMENT' },
+    equilibraImgAlt: {
+      ko: 'Equilibra — 꽃이 만발한 언덕의 선로 위에서 수리공과 노란 망토를 두른 소녀, 작은 황동 로봇이 낡은 궤도 수레를 타고 저울 모양의 탑이 솟은 폐허 도시로 향하는 일러스트',
+      en: 'Equilibra — on a railway across a hillside in full bloom, a repairer, a girl in a yellow cape and a small brass robot ride a worn rail cart toward a ruined city crowned by a tower shaped like a pair of scales',
+    },
 
     featuredTitle: { ko: 'EXPLORE OUR WORKS! ⚡', en: 'EXPLORE OUR WORKS! ⚡' },
     featuredSubtitle: {
@@ -105,6 +110,16 @@ export const dict = {
     },
     featuredAria: { ko: '대표 작품', en: 'Featured projects' },
     featured: [
+      {
+        slug: 'equilibra',
+        tag: { ko: '퍼즐 어드벤처 게임', en: 'Puzzle Adventure Game' },
+        name: 'Equilibra',
+        date: { ko: '개발 중', en: 'In Dev' },
+        desc: {
+          ko: '세상이 멈춘 지 60년, 수리공과 정체불명의 소녀 나루가 낡은 궤도 수레로 날씨가 멈춘 땅을 지나며 잠든 탑들을 고치고 깨우는 퍼즐 어드벤처입니다.',
+          en: 'A puzzle adventure: sixty years after the world stopped, a repairer and a mysterious girl named Naru ride a worn rail cart across lands of frozen weather, fixing and waking the sleeping towers.',
+        },
+      },
       {
         slug: 'windup-guard',
         tag: { ko: '디펜스 게임', en: 'Defense Game' },
