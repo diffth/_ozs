@@ -87,6 +87,17 @@ const SLIDES = [
     sticker: 'home.offRouteSticker',
     tone: 'blue',
   },
+  {
+    key: 'windup-guard',
+    name: 'Windup Guard',
+    webp: '/img/windup-guard.webp',
+    jpg: '/img/windup-guard.jpg',
+    width: 1672,
+    height: 941,
+    alt: 'home.windupGuardImgAlt',
+    sticker: 'home.windupGuardSticker',
+    tone: 'red',
+  },
 ]
 
 function prefersReducedMotion() {

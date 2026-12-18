@@ -92,6 +92,11 @@ export const dict = {
       ko: 'OFF ROUTE — 해 질 녘 해양 도시의 난간에 선 직원이 건물 사이를 흐르는 수직 수로와 수상버스를 바라보는 일러스트',
       en: 'OFF ROUTE — a worker at a railing at sunset, looking out over an ocean city where vertical canals and water buses run between the towers',
     },
+    windupGuardSticker: { ko: '🛠️ 개발중', en: '🛠️ IN DEVELOPMENT' },
+    windupGuardImgAlt: {
+      ko: 'Windup Guard — 달밤의 아이 방에서 등에 태엽이 달린 빨간 제복의 장난감 근위병이 잠든 아이 앞에 서서 창밖에서 뻗어 오는 나뭇가지 손을 막아서는 일러스트',
+      en: 'Windup Guard — in a moonlit child’s room, a toy guardsman in a red tunic with a windup key in his back stands before a sleeping child, holding off a branch-like hand reaching in through the window',
+    },
 
     featuredTitle: { ko: 'EXPLORE OUR WORKS! ⚡', en: 'EXPLORE OUR WORKS! ⚡' },
     featuredSubtitle: {
@@ -100,6 +105,16 @@ export const dict = {
     },
     featuredAria: { ko: '대표 작품', en: 'Featured projects' },
     featured: [
+      {
+        slug: 'windup-guard',
+        tag: { ko: '디펜스 게임', en: 'Defense Game' },
+        name: 'Windup Guard',
+        date: { ko: '개발 중', en: 'In Dev' },
+        desc: {
+          ko: '밤마다 아이의 방으로 몰려오는 악몽을, 선반을 떠나지 않는 낡은 태엽 근위병의 사거리 안으로 동료 장난감을 배치해 몰아넣으며 아침까지 막아 내는 디펜스 게임입니다.',
+          en: 'A defense game: every night, place fellow toys to drive the nightmares pouring into a child’s room into the range of a worn windup guardsman who never leaves his shelf, and hold out until morning.',
+        },
+      },
       {
         slug: 'off-route',
         tag: { ko: '3D 액션 어드벤처 게임', en: '3D Action Adventure Game' },

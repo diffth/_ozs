@@ -8,6 +8,41 @@
 // ─────────────────────────────────────────────
 export const products = [
   {
+    slug: 'windup-guard',
+    index: '11',
+    name: 'Windup Guard',
+    kind: 'Game',
+    year: '2026',
+    status: 'in-development',
+    summary: {
+      ko: '밤마다 아이의 방으로 몰려오는 악몽을 선반 위의 낡은 태엽 근위병과 동료 장난감들이 막아 내는 디펜스 게임.',
+      en: 'A defense game in which a worn windup guardsman on a shelf and his fellow toys hold back the nightmares that pour into a child’s room every night.',
+    },
+    description: {
+      ko: '아이의 방이 맵이고, 하룻밤이 한 스테이지입니다. 방문과 창문, 옷장, 침대 밑에서 나온 악몽이 잠든 아이의 침대로 향하고, 아침이 올 때까지 버티면 이깁니다. 주인공인 낡은 장난감 근위병은 자리를 떠나지 않는다는 규율대로 선반 위에서 움직이지 않으며, 끝까지 감기지 않는 태엽으로 사거리 안에 들어온 악몽만 막을 수 있습니다. 그래서 동료 장난감을 배치해 악몽을 근위병 앞으로 몰아넣는 것이 핵심입니다. 주인을 잃고도 빈 방을 지키던 근위병이 새 아이를 만나 명령이 아닌 자기 선택으로 다시 보초를 서는 이야기이며, 한국어 부제는 《태엽 근위병》입니다. 지금 개발하고 있습니다.',
+      en: 'The child’s room is the map and one night is one stage. Nightmares come out of the door, the window, the wardrobe and from under the bed and head for the sleeping child; hold out until morning and you win. The hero, a worn toy guardsman, follows the rule that a guard never leaves his post: he stays on his shelf, and with a spring that no longer winds all the way he can only stop the nightmares that come within his range. So the heart of the game is placing fellow toys to drive the nightmares in front of him. It is the story of a guard who kept watch over an empty room after losing his owner, and who, on meeting a new child, stands guard again by his own choice rather than by order. Currently in development.',
+    },
+    thumb: '/img/windup-guard.jpg',
+    cover: '/img/windup-guard.jpg',
+    shots: [],
+    spec: [
+      {
+        label: { ko: '장르', en: 'Genre' },
+        value: { ko: '디펜스', en: 'Defense' },
+      },
+      {
+        label: { ko: '게임엔진', en: 'Game engine' },
+        value: 'Unreal Engine',
+      },
+      {
+        label: { ko: '역할', en: 'Role' },
+        value: { ko: '기획, 디자인, 개발', en: 'Planning, design, development' },
+      },
+    ],
+    stores: [],
+    presskit: false,
+  },
+  {
     slug: 'off-route',
     index: '10',
     name: 'OFF ROUTE',
