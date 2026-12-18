@@ -102,6 +102,11 @@ export const dict = {
       ko: 'Equilibra — 꽃이 만발한 언덕의 선로 위에서 수리공과 노란 망토를 두른 소녀, 작은 황동 로봇이 낡은 궤도 수레를 타고 저울 모양의 탑이 솟은 폐허 도시로 향하는 일러스트',
       en: 'Equilibra — on a railway across a hillside in full bloom, a repairer, a girl in a yellow cape and a small brass robot ride a worn rail cart toward a ruined city crowned by a tower shaped like a pair of scales',
     },
+    quixoticSticker: { ko: '🛠️ 개발중', en: '🛠️ IN DEVELOPMENT' },
+    quixoticImgAlt: {
+      ko: 'Quixotic — 라만차의 황금빛 들판에서 창을 치켜든 돈키호테가 로시난테를 타고 놀라 달아나는 양 떼 속으로 돌진하고, 밀짚모자를 쓴 산초가 울타리를 붙잡은 채 손을 뻗어 말리는 일러스트',
+      en: 'Quixotic — on the golden fields of La Mancha, Don Quixote charges on Rocinante with his lance raised into a flock of panicked, fleeing sheep, while Sancho in a straw hat clings to a fence and reaches out to stop him',
+    },
 
     featuredTitle: { ko: 'EXPLORE OUR WORKS! ⚡', en: 'EXPLORE OUR WORKS! ⚡' },
     featuredSubtitle: {
@@ -110,6 +115,16 @@ export const dict = {
     },
     featuredAria: { ko: '대표 작품', en: 'Featured projects' },
     featured: [
+      {
+        slug: 'quixotic',
+        tag: { ko: '액션 어드벤처 게임', en: 'Action Adventure Game' },
+        name: 'Quixotic',
+        date: { ko: '개발 중', en: 'In Dev' },
+        desc: {
+          ko: '풍차가 거인으로 보이는 돈키호테의 망상과 그 뒷수습을 하는 산초의 현실, 두 시선을 오가며 라만차를 걷는 3인칭 액션 어드벤처입니다.',
+          en: 'A third-person action adventure: cross La Mancha by moving between Don Quixote’s delusion, where windmills are giants, and the reality of Sancho, who cleans up after him.',
+        },
+      },
       {
         slug: 'equilibra',
         tag: { ko: '퍼즐 어드벤처 게임', en: 'Puzzle Adventure Game' },

@@ -109,6 +109,17 @@ const SLIDES = [
     sticker: 'home.equilibraSticker',
     tone: 'yellow',
   },
+  {
+    key: 'quixotic',
+    name: 'Quixotic',
+    webp: '/img/quixotic.webp',
+    jpg: '/img/quixotic.jpg',
+    width: 1671,
+    height: 941,
+    alt: 'home.quixoticImgAlt',
+    sticker: 'home.quixoticSticker',
+    tone: 'purple',
+  },
 ]
 
 function prefersReducedMotion() {

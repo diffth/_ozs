@@ -8,6 +8,41 @@
 // ─────────────────────────────────────────────
 export const products = [
   {
+    slug: 'quixotic',
+    index: '13',
+    name: 'Quixotic',
+    kind: 'Game',
+    year: '2026',
+    status: 'in-development',
+    summary: {
+      ko: '한 사람에게는 거인이고 다른 사람에게는 풍차인 라만차를 돈키호테와 산초의 두 시선으로 오가며 걷는 3인칭 액션 어드벤처.',
+      en: 'A third-person action adventure across a La Mancha that is giants to one man and windmills to the other, played through the two views of Don Quixote and Sancho.',
+    },
+    description: {
+      ko: '기사도 소설에 빠져 스스로 기사가 된 늙은 시골 귀족 돈키호테와, 섬 하나를 다스리게 해 주겠다는 약속에 따라나선 농부 산초 판사가 같은 길을 걷지만 같은 세계를 보지 않습니다. 돈키호테의 눈에 풍차는 팔이 넷 달린 거인이고 흙먼지를 일으키는 양 떼는 맞부딪치는 두 군대입니다. 플레이어는 빛나는 로망스 속에서 싸우는 돈키호테의 망상 시점과, 부서진 풍차 날개값을 물어 주고 성난 양치기들을 달래는 산초의 현실 시점을 오갑니다. 두 사람이 한 일은 과장된 소문이 되어 라만차에 퍼지고, 마지막에 무엇을 믿을지는 플레이어가 고릅니다. 한국어 부제는 《풍차와 거인》이며 지금 개발하고 있습니다.',
+      en: 'Don Quixote, an ageing country gentleman who read so many tales of chivalry that he made himself a knight, and Sancho Panza, a farmer who follows him on the promise of an island to govern, walk the same road but do not see the same world. To Don Quixote the windmills are four-armed giants and a flock of sheep raising dust is two armies about to clash. You move between Don Quixote’s view, fighting inside a shining romance, and Sancho’s view of what is really there — paying for broken windmill sails and calming angry shepherds. What the two of them do spreads across La Mancha as exaggerated rumour, and in the end what to believe is up to you. Currently in development.',
+    },
+    thumb: '/img/quixotic.jpg',
+    cover: '/img/quixotic.jpg',
+    shots: [],
+    spec: [
+      {
+        label: { ko: '장르', en: 'Genre' },
+        value: { ko: '3인칭 액션 어드벤처', en: 'Third-person action adventure' },
+      },
+      {
+        label: { ko: '게임엔진', en: 'Game engine' },
+        value: 'Unreal Engine',
+      },
+      {
+        label: { ko: '역할', en: 'Role' },
+        value: { ko: '기획, 디자인, 개발', en: 'Planning, design, development' },
+      },
+    ],
+    stores: [],
+    presskit: false,
+  },
+  {
     slug: 'equilibra',
     index: '12',
     name: 'Equilibra',
