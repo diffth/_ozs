@@ -17,7 +17,7 @@ const SLIDES = [
     alt: 'home.heroImgAlt',
     sticker: 'home.heroSticker',
     tone: 'yellow',
-    href: 'https://diffth.itch.io/wind-courier',
+    href: 'https://store.steampowered.com/app/5716890/',
   },
   {
     key: 'naias',
