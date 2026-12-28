@@ -29,7 +29,7 @@ const SLIDES = [
     alt: 'home.mintImgAlt',
     sticker: 'home.mintSticker',
     tone: 'blue',
-    href: 'https://diffth.itch.io/naias',
+    href: 'https://store.steampowered.com/app/5870550/',
   },
   {
     // 아직 공개 페이지가 없어 링크 없이 그림만 보여줍니다.

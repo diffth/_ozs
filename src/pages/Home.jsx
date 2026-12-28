@@ -148,7 +148,7 @@ export default function Home() {
           <div className="mint-sec__img-float">
             <a
               className="mint-sec__img-frame"
-              href="https://diffth.itch.io/naias"
+              href="https://store.steampowered.com/app/5870550/"
               target="_blank"
               rel="noopener noreferrer"
               style={{ display: 'block' }}

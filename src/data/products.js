@@ -323,6 +323,10 @@ export const products = [
     ],
     stores: [
       {
+        label: { ko: 'Steam 에서 찜하기', en: 'Wishlist on Steam' },
+        href: 'https://store.steampowered.com/app/5870550/',
+      },
+      {
         label: { ko: 'itch.io 에서 보기', en: 'View on itch.io' },
         href: 'https://diffth.itch.io/naias',
       },
